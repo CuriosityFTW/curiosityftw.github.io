@@ -566,8 +566,8 @@
     justify-content: center;
     height: 100vh;*/
     text-align: center;
-    /*height: 338px;*/
-    height: auto;
+    height: 338px;
+    /*height: auto;*/
     overflow: visible;
 }
 
