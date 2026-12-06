@@ -584,6 +584,14 @@
     height: auto;
 }
 
+/* Make the box full-width on mobile/narrow screens */
+@media (max-width: 768px) {
+  .left_box {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
 .categories {
     list-style-type: none; /* no bullets */
     margin-top: 20px;
