@@ -547,6 +547,7 @@
 */
 .left_box {
     /*display: flex;*/
+    align-self: flex-start; /* Stops .left_box from stretching with .right_box */
     width: 25%;
     /*background-color: white;*/
     /*background: rgb(220, 220, 220);*/
@@ -580,7 +581,7 @@
     /*padding: 0;*/
     margin-top: 5px;
     margin-bottom: 0px;
-    line-height: 1.25;
+    line-height: 1;
     height: auto;
 }
 
